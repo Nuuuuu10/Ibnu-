@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portofolio Ibnu Fajri</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            color: white;
+        }
+        header {
+            background-color: #111827;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 24px;
+            color: #6ee7b7;
+            letter-spacing: 2px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #006be6;
+        }
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 60px 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .intro-text {
+            max-width: 600px;
+        }
+        .intro-text h1 {
+            font-size: 3rem;
+            margin: 0;
+            line-height: 1.2;
+        }
+        .intro-text h1 .highlight {
+            color: #bfff49;
+        }
+        .intro-text p {
+            margin-top: 20px;
+            font-weight: 300;
+            line-height: 1.6;
+        }
+        .buttons {
+            margin-top: 30px;
+        }
+        .btn-download {
+            background-color: #6ee7b7;
+            border: none;
+            padding: 12px 30px;
+            color: #0f172a;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-right: 20px;
+            font-size: 1rem;
+        }
+        .btn-watch {
+            background-color: transparent;
+            border: none;
+            color: white;
+            font-weight: 500;
+            cursor: pointer;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+        }
+        .btn-watch svg {
+            margin-right: 10px;
+            fill: #6ee7b7;
+        }
+        .photo-wrapper {
+            border: 8px solid #6ee7b7;
+            border-radius: 30px;
+            overflow: hidden;
+            width: 320px;
+            height: 400px;
+            flex-shrink: 0;
+            box-shadow: 0 0 30px #6ee7b7a0;
+        }
+        .photo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        @media(max-width: 900px) {
+            .container {
+                flex-direction: column;
+                padding: 40px 20px;
+            }
+            .photo-wrapper {
+                margin-top: 40px;
+                width: 250px;
+                height: 320px;
+            }
+            .intro-text h1 {
+                font-size: 2.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Ibnu Fajri</div>
+        <nav>
+            <a href="PORTOFOLIO.html">Beranda</a>
+            <a href="tentangsaya.html" target="_blank">Tentang saya</a> 
+            <a href="https://wa.me/6285772444788" target="_blank">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <div class="intro-text">
+            <h1>Halo, saya <span class="highlight">Ibnu Fajri</span>!<br />Ahli Rekayasa Perangkat Lunak</h1>
+            <p>
+                Saya seorang ahli rekayasa perangkat lunak yang berdedikasi dengan misi untuk
+                menciptakan solusi teknologi yang inovatif dan efisien. Dengan keahlian dalam
+                pengembangan aplikasi dan pemahaman mendalam tentang prinsip rekayasa perangkat lunak,
+                saya fokus pada menciptakan produk yang berkualitas dan memenuhi kebutuhan pengguna.
+            </p>
+            <div class="buttons">
+                <button class="btn-download">Unduh CV</button>
+                <button class="btn-watch">
+                    <svg width="24" height="24" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    Tonton Video 
+                </button>
+            </div>
+        </div>
+        <div class="photo-wrapper">
+            <img src="foto.jpg" />
+        </div>
+    </section>
+    <!-- Tambahkan sebelum tag </body> -->
+<footer style="background-color: #05053056; padding: 20px 40px; text-align: center; color: rgb(255, 255, 255); font-weight: 500;">
+    <p>Kontak saya:</p>
+    <p>
+        WhatsApp: <a href="https://wa.me/6285772444788" target="_blank" style="color: #6e70e7; text-decoration: none;">+62 857-7244-4788</a> | 
+        Instagram: <a href="https://instagram.com/nufskie3" target="_blank" style="color: #6e80e7; text-decoration: none;">@nufskie3</a>
+    </p>
+</footer>
+
+</body>
+</html>
